@@ -1,0 +1,32 @@
+[
+    {
+        "id": 4,
+        "name": "Pyterson",
+        "news": [
+            {
+                "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+                "description": "Pyterson, investir hoje é o caminho para um futuro financeiro mais seguro"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Pip",
+        "news": [
+            {
+                "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+                "description": "Pip, investir hoje é o caminho para um futuro financeiro mais seguro"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Pep",
+        "news": [
+            {
+                "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+                "description": "Pep, investir hoje é o caminho para um futuro financeiro mais seguro"
+            }
+        ]
+    }
+]
